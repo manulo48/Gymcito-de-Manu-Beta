@@ -398,7 +398,7 @@ function renderCloud(){
   html+=`<div class="card" style="margin-top:14px"><h3>Restablecer contraseña</h3><p>Se abrió una sesión temporal de recuperación desde el correo.</p><label>Nueva contraseña (mínimo 10 caracteres)<input type="password" id="cloudNewPassword" autocomplete="new-password"></label>
   <div class="cloud-actions"><button class="btn" id="cloudNewPasswordBtn">Cambiar contraseña</button></div></div>`;
  }else if(!cloudUser){
-  html+=`<div class="card" style="margin-top:14px"><h3>Entra con tu cuenta personal</h3><p>Utiliza el mismo correo y contraseña en ambos dispositivos. La app <strong>no mantiene la sesión tras cerrar y reabrir</strong> la página, como solicitaste.</p>
+  html+=`<div class="card" style="margin-top:14px"><h3>Entra con tu cuenta personal</h3><p>Utiliza el mismo correo y contraseña en ambos dispositivos.</p>
   <div class="cloud-form"><div><label>Correo electrónico</label><input id="cloudEmail" type="email" autocomplete="username" placeholder="tu@correo.com"></div><div><label>Contraseña</label><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Mínimo 8 caracteres"></div></div>
   <div class="cloud-actions"><button class="btn" id="cloudLogin">Iniciar sesión</button><button class="btn secondary" id="cloudSignup">Crear cuenta una vez</button><button class="btn ghost" id="cloudReset">Olvidé mi contraseña</button></div></div>`;
  }else{
