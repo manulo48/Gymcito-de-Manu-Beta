@@ -10,7 +10,7 @@
   <style>
     /* CSS: apariencia */
     body {
-      background: #10271f;
+      background: #102040;
       color: white;
       text-align: center;
       font-family: Arial, sans-serif;
@@ -30,12 +30,12 @@
 
 <body>
   <!-- HTML: estructura -->
-  <h1>Mi primera página de Gymcito</h1>
+  <h1>Mi camino a la hipertrofia</h1>
 
   <p id="experiencia">Experiencia: 0 XP</p>
 
   <button onclick="ganarXP()">
-    Ganar 10 XP
+    Ganar 20 XP
   </button>
 
   <script>
@@ -43,7 +43,7 @@
     let xp = 0;
 
     function ganarXP() {
-      xp = xp + 10;
+      xp = xp + 20;
 
       document.getElementById("experiencia")
         .textContent = "Experiencia: " + xp + " XP";
