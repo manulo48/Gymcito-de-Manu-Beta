@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Mi primera página</title>
+
+  <style>
+    /* CSS: apariencia */
+    body {
+      background: #10271f;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding: 40px;
+    }
+
+    button {
+      background: #d7b665;
+      border: none;
+      border-radius: 10px;
+      padding: 15px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HTML: estructura -->
+  <h1>Mi primera página de Gymcito</h1>
+
+  <p id="experiencia">Experiencia: 0 XP</p>
+
+  <button onclick="ganarXP()">
+    Ganar 10 XP
+  </button>
+
+  <script>
+    // JavaScript: funcionamiento
+    let xp = 0;
+
+    function ganarXP() {
+      xp = xp + 10;
+
+      document.getElementById("experiencia")
+        .textContent = "Experiencia: " + xp + " XP";
+    }
+  </script>
+</body>
+</html>
